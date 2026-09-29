@@ -7,4 +7,4 @@ This repository was created for the SWE573 – Software Development Practice cou
 - [[Basic Git Commands]]
 - [[Test]]
 - [[Reverse Test Page]]
-- [Gmail][https://mail.google.com]
+- [Gmail](https://mail.google.com)
