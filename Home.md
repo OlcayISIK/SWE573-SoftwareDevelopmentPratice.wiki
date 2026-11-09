@@ -1,7 +1,40 @@
 Welcome to the SWE573-SoftwareDevelopmentPratice wiki!
 This repository was created for the SWE573 – Software Development Practice course project and its related requirements as part of the Master’s Program in Software Engineering at Boğaziçi University.
 
+## Indigenous Crafts: Interactive World Map of Indigenous Handmade Crafts
+
+An interactive world map of handmade crafts and the cultures that make them. Anyone can explore crafts on the map, in a list, and with search and filters. Registered users publish crafts with places, photos, videos, documents, tools, materials, colors, dimensions, and dates, share their own stories about crafts, favorite crafts, follow contributors, and report content. Admins review reports and keep the content accurate and respectful.
+
+| | |
+|---|---|
+| **Live site** | https://swe573softwaredevelopmentpractice.onrender.com |
+| **API** | https://indigenous-crafts-api.onrender.com/api/v1/ |
+| **API documentation** | https://indigenous-crafts-api.onrender.com/api/docs/ |
+| **Project board** | [GitHub Project #2](https://github.com/users/OlcayISIK/projects/2) |
+| **Milestones** | [Milestones](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/milestones) |
+
+The free hosting plan sleeps after 15 minutes without visitors, so the first page load can take about a minute.
+
+## Where to start
+
+| If you want to... | Read |
+|---|---|
+| Find a deliverable (SRS, architecture, test plan, report) | [[Deliverables]] |
+| See how work is planned, branched, reviewed, and merged | [[Development Workflow]] |
+| Understand the automated tests and deployment | [[CI-CD Pipeline]] |
+| Know how the live site runs, is configured, and logged | [[Deployment and Operations]] |
+| Get the big picture of the system | [[Architecture]] |
+| Know what is tested and how | [[Testing]] |
+| Run the project on your machine | [[Local Development]] |
+
 ## Pages
 
 - [[Who Am I?]]
 - [[Basic Git Commands]]
+- [[Deliverables]]
+- [[Development Workflow]]
+- [[CI-CD Pipeline]]
+- [[Deployment and Operations]]
+- [[Architecture]]
+- [[Testing]]
+- [[Local Development]]
