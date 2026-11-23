@@ -16,6 +16,6 @@
 - [[Basic Git Commands]]
 
 **Links**
-- [Live site](https://swe573softwaredevelopmentpractice.onrender.com)
+- [Live site](https://indigenous-crafts-swe.onrender.com)
 - [Project board](https://github.com/users/OlcayISIK/projects/2)
 - [Milestones](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/milestones)

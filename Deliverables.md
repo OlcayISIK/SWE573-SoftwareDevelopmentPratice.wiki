@@ -38,7 +38,7 @@ The source code in this repository. Every feature was built as a task issue unde
 
 | Deliverable | Issue | Document |
 |---|---|---|
-| Deployment and release | [#15](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/issues/15) | Live at https://swe573softwaredevelopmentpractice.onrender.com; see [[Deployment and Operations]] |
+| Deployment and release | [#15](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/issues/15) | Live at https://indigenous-crafts-swe.onrender.com; see [[Deployment and Operations]] |
 | User and technical documentation | [#16](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/issues/16) | [16 - User and Technical Documentation.pdf](https://github.com/user-attachments/files/33912196/16.-.User.and.Technical.Documentation.pdf) |
 
 ## Project Closeout (due 12 December 2026)

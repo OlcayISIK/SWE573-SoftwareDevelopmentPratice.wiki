@@ -4,7 +4,7 @@ The application runs on [Render](https://render.com) as three services. They are
 
 ```mermaid
 flowchart LR
-    U([Browser]) --> FE[Static site<br/>swe573softwaredevelopmentpractice]
+    U([Browser]) --> FE[Static site<br/>indigenous-crafts-swe]
     U -->|API calls| BE[Web service<br/>indigenous-crafts-api<br/>Docker, Gunicorn]
     BE --> DB[(PostgreSQL)]
     BE -->|address lookup| N[OpenStreetMap<br/>Nominatim]
@@ -15,7 +15,7 @@ flowchart LR
 
 | Service | Render type | Address |
 |---|---|---|
-| Frontend | Static site, built from `frontend/` | https://swe573softwaredevelopmentpractice.onrender.com |
+| Frontend | Static site, built from `frontend/` | https://indigenous-crafts-swe.onrender.com |
 | Backend | Web service, Docker image from `backend/` | https://indigenous-crafts-api.onrender.com |
 | Database | Render PostgreSQL | Internal to Render |
 

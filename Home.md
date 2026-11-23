@@ -7,7 +7,7 @@ An interactive world map of handmade crafts and the cultures that make them. Any
 
 | | |
 |---|---|
-| **Live site** | https://swe573softwaredevelopmentpractice.onrender.com |
+| **Live site** | https://indigenous-crafts-swe.onrender.com |
 | **API** | https://indigenous-crafts-api.onrender.com/api/v1/ |
 | **API documentation** | https://indigenous-crafts-api.onrender.com/api/docs/ |
 | **Project board** | [GitHub Project #2](https://github.com/users/OlcayISIK/projects/2) |
