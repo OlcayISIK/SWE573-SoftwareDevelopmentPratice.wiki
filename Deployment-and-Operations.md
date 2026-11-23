@@ -16,7 +16,7 @@ flowchart LR
 | Service | Render type | Address |
 |---|---|---|
 | Frontend | Static site, built from `frontend/` | https://indigenous-crafts-swe.onrender.com |
-| Backend | Web service, Docker image from `backend/` | https://indigenous-crafts-api.onrender.com |
+| Backend | Web service, Docker image from `backend/` | https://indigenous-crafts-api.onrender.com/api/docs/ (the API is under `/api/v1/`) |
 | Database | Render PostgreSQL | Internal to Render |
 
 ## Backend web service

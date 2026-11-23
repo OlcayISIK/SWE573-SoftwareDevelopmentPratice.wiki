@@ -45,7 +45,7 @@ Both ways were tested from a fresh clone on 23 November 2026, on Windows 11 with
    | Address | What |
    |---|---|
    | http://localhost:5173 | The map |
-   | http://localhost:8000/api/v1/ | The API |
+   | http://localhost:8000/api/v1/crafts/ | The API (every endpoint is under `/api/v1/`) |
    | http://localhost:8000/api/docs/ | Interactive API documentation |
    | http://localhost:8000/api/v1/health/ | Health check: `{"success": true, "data": {"status": "ok"}, ...}` |
 
