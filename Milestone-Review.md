@@ -1,119 +1,111 @@
 # Milestone Review
 
-Review of the milestone that delivers the working, deployed release of Indigenous Crafts, against Milestone 1 (requirements and design: SRS draft v0.1 of 4 October 2026, use cases, and architecture). Period: 4 October to 23 November 2026. Written 23 November 2026.
+The milestone review submitted for Milestone 2, also in the repository as [reports/m2_review_ISIK.md](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/blob/main/reports/m2_review_ISIK.md). **Olcay Işık** · 23 November 2026 · Period reviewed: Milestone 1 (4 October 2026) to the MVP release
 
-## 1. Summary
+## 1. Project status
 
-The MVP is built, tested, documented, and deployed. Anyone can explore crafts on a world map, search and filter them, and read their pages; registered users publish crafts, share stories, favorite, follow, and report content; admins review reports. Every change went through a pull request whose tests had to pass, and only a passing main branch was deployed.
+**What works.** The core workflow runs end to end on the deployment (https://indigenous-crafts-swe.onrender.com): exploring crafts on a clustered map and in a list, word-start search with filter counts, search near a place, craft pages with places, media, attributes, and dates; registration and login; publishing and editing crafts; community stories; favorites, follows, and notifications; reporting crafts, list items, and stories, and admin review with history. 725 automated tests pass on every change, and only a passing main branch is deployed.
 
-| Measure | At Milestone 1 | Now |
+**What does not work.**
+
+- The deployment has no email service: new accounts are verified automatically, and verification and password-reset emails are not sent (FR-02 is partial).
+- Files uploaded on the deployment are lost when the backend redeploys, because the free host has no persistent disk; the sample photos are restored automatically.
+- Whether a first-time user finds a craft within 30 seconds (NFR-01) has not been measured.
+- Not built: the AI assistance layer (FR-20), the endangered status, audio recordings, and side-by-side comparison (FR-30 to FR-32).
+
+**What changed since Milestone 1.** The requirements grew from 20 to 32 functional and from 8 to 12 non-functional requirements: 16 modified, 16 added, none removed. The data model became structured (shared lists, several places per craft, colors, dates), stories were added, and request logging, a health check, documented API examples, and a CI/CD pipeline were built. Since Milestone 1: 70 merged pull requests, 725 automated tests, and one round of user tests.
+
+## 2. Requirements addressed, with evidence links
+
+Every requirement, with links to its documentation, code, tests, and deployed feature, is on the wiki page [Requirement Status](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/wiki/Requirement-Status). Completed means documented, tested, and deployed: 27 of 32 functional and 11 of 12 non-functional requirements.
+
+| Area | Requirements | Evidence |
 |---|---|---|
-| Functional requirements | 20 (draft) | 32: 27 completed, 1 partial, 4 not started (deferred or Won't) |
-| Non-functional requirements | 8 (draft) | 12: 11 completed, 1 partial |
-| Merged pull requests | 0 | 65 |
-| Commits on main | 4 | 268 |
-| Issues | 27 | 79, of which 76 closed |
-| Automated tests | 0 | 725, all passing (462 backend, 252 frontend, 11 end-to-end) |
-| Coverage | | 96.5% backend statements, 93.7% frontend lines |
-| Deployment | None | Live at https://indigenous-crafts-swe.onrender.com, API at https://indigenous-crafts-api.onrender.com/api/docs/ |
+| Browsing without an account | FR-01, FR-03 | PR [#51](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/pull/51), [#74](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/pull/74); tests `test_browsing.py`, `browsing.test.tsx` |
+| Craft entries, places, attributes, media, dates | FR-04 to FR-09, FR-24 | PR [#50](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/pull/50), [#93](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/pull/93), [#118](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/pull/118), [#130](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/pull/130); tests `test_crafts.py`, `test_places.py`, `test_media.py`, `form.test.tsx` |
+| Contribution and moderation | FR-10 to FR-12, FR-28 | PR [#53](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/pull/53), [#54](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/pull/54), [#95](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/pull/95), [#144](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/pull/144); tests `test_review.py`, `test_item_reports.py`, `test_story_reports.py`, end-to-end `moderation.spec.ts` |
+| Social features and stories | FR-13 to FR-15, FR-26 | PR [#55](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/pull/55), [#56](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/pull/56), [#142](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/pull/142), [#143](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/pull/143); tests `test_social.py`, `test_notifications.py`, `test_craft_stories.py`, end-to-end `stories.spec.ts` |
+| Profiles and privacy | FR-16 to FR-19 | PR [#48](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/pull/48), [#77](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/pull/77); tests `test_profiles.py`, `profiles.test.tsx` |
+| Search and exploration | FR-21 to FR-23 | PR [#114](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/pull/114), [#129](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/pull/129), [#131](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/pull/131); tests `test_browsing.py`, `test_area_filter.py`, end-to-end `map-search.spec.ts` |
+| Lists, address lookup, drafts | FR-25, FR-27, FR-29 | PR [#92](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/pull/92), [#94](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/pull/94), [#117](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/pull/117); tests `test_lookups.py`, `test_geocoding.py`, `useDraft.test.ts` |
+| Quality requirements | NFR-02 to NFR-12 | Query-count, accessibility (axe), mobile end-to-end, security, logging, and deployment tests; see the Requirement Status page |
 
-## 2. Deliverables of this milestone
+## 3. Requirements deferred or dropped, with justification
 
-| Deliverable | Status | Where |
+| Requirement | Decision | Justification |
 |---|---|---|
-| Working, deployed, dockerized MVP | Done | Live site; `docker compose up --build`; [[Deployment and Operations]] |
-| Updated SRS with a changelog against Milestone 1 | Done | [SRS v1.0](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/blob/main/docs/Indigenous_Crafts_SRS_v1.0.pdf), section 1 |
-| Design documents consistent with the code | Done | [Backend](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/blob/main/docs/Indigenous_Crafts_Backend_Architecture_v1.0.pdf) and [frontend](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/blob/main/docs/Indigenous_Crafts_Frontend_Architecture_v1.0.pdf) architecture v1.0 |
-| Requirement status table | Done | [[Requirement Status]] |
-| API documentation with examples | Done | Swagger UI at `/api/docs/`, examples for 8 endpoints; [docs/openapi.yaml](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/blob/main/docs/openapi.yaml) |
-| Test plan and results, unit and user tests, verbose output | Done | [Test Plan and Results v2.0](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/blob/main/docs/Indigenous_Crafts_Test_Plan_and_Results_v2.0.pdf); [docs/test-results/](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/tree/main/docs/test-results) |
-| Installation instructions with Docker and system requirements | Done | [[Installation]]; [User and Technical Documentation v2.0](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/blob/main/docs/Indigenous_Crafts_User_and_Technical_Documentation_v2.0.pdf) |
-| Milestone review | Done | This page |
-| Individual contributions | Done | [[Individual Contributions]] |
-| Short video demo | To do | Planned in section 9 |
-| AI_USAGE.md | Done | [AI_USAGE.md](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/blob/main/AI_USAGE.md); its summary goes into the final report |
+| FR-20 AI assistance layer | Deferred | Optional in the SRS draft and not needed for the core workflow; specified separately in issue [#24](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/issues/24) for a later version |
+| FR-30 Living or endangered status | Won't in this release | Ranked third in the questionnaire, but a reliable status needs authoritative sources such as UNESCO's lists and curator review, not a value any contributor can set; it is the first item of future work |
+| FR-31 Audio recordings | Won't in this release | Ranked last of the features in the questionnaire (issue #5), and not needed for the core workflow |
+| FR-32 Side-by-side comparison | Won't in this release | A "nice to have" in the interviews; shared lists and filters already show the same technique or material across cultures |
+| FR-02 email part | Partial | Implemented and tested; the deployment has no email provider yet |
+| NFR-01 30-second target | Partial | The user tests showed the task is completed without help, but did not time it |
 
-## 3. What was built, and when
+No requirement was removed. The full changelog is in [SRS v1.0](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/blob/main/docs/Indigenous_Crafts_SRS_v1.0.pdf), section 1.
 
-| Dates | Work | Pull requests |
-|---|---|---|
-| 6 Oct | Architecture documents; backend: setup, registration, login, profiles, crafts, browsing, media, reports, review, favorites, follows, notifications | #32 to #58 |
-| 7 Oct | Frontend for every backend feature, end-to-end tests; then structured crafts: shared lists with seed data, address lookup, reports on list items, colors | #70 to #99 |
-| 13 to 16 Oct | 35 sample crafts with credited photos; search by word starts with filter counts; description and story; dimensions with units; descriptions for list items; crafts in several places | #101 to #119 |
-| 21 to 24 Oct | Category icons, a full redesign, search by features, main color, craft dates, search near a place; the CI/CD pipeline with deployment to Render; request logging | #122 to #134 |
-| 2 to 9 Nov | Stories by registered users, shown as an accordion, and reporting and reviewing them | #142 to #144 |
-| 23 Nov | Release documents: SRS v1.0, design documents, API examples, verbose test reports, test plan and results, installation, user documentation | #147 to #157 |
+## 4. Design changes and the reasoning behind them
 
-## 4. What changed since Milestone 1
-
-**Requirements.** The SRS grew from 20 to 32 functional and from 8 to 12 non-functional requirements; 12 functional and 4 non-functional requirements were modified, and none were removed. The main reasons: the draft data model was too coarse (one region and one free-text description per craft), several elicitation findings had no requirement (search ranked second in the questionnaire), and implementation revealed constraints (free hosting, the OpenStreetMap usage policy, public write endpoints). The details are in the SRS v1.0 changelog.
-
-**Design.** The architecture held: a React single-page application, a Django REST API split into apps with enforced boundaries, and PostgreSQL. What changed is the data model (structured lists, places, colors, dates, stories), and additions the draft did not have: server-side address lookup, request logging, a health check, and documented API examples.
-
-**Plan.** The GitHub milestones were followed in order. All 55 implementation issues were closed by 9 November, before the Implementation due date (20 November). Work that came from using the running system (stories, places, the redesign, four new ways to search) was added as new task issues with their own estimates, so scope changes stayed visible.
-
-## 5. Quality
-
-- **Tests:** 725 automated tests pass on every pull request, up from 628 in October. Coverage is 96.5% of backend statements and 93.7% of frontend lines, above the 90% and 85% targets.
-- **Defects:** 16 defects were found and fixed, each with a regression test where it was in code; none are open. The verbose test output added in this milestone revealed three of them, including invalid HTML around the story report dialog.
-- **User tests:** three participants used the live site on their own; all completed the four tasks (find a craft, search and filter, register and publish, social features and reporting). They liked search, filters, and the craft pages, and found the first visit slow, which is the free host waking up.
-- **Open:** NFR-01 (a first-time user finds a craft within 30 seconds) is partial because the user tests were not timed, and FR-02 is partial because the deployment has no email service, so it verifies new accounts automatically.
-
-## 6. Process and tools
-
-| Practice or tool | How it worked |
+| Change | Reasoning |
 |---|---|
-| GitHub issues with a template and SLA labels | 79 issues, each with acceptance criteria and an estimate (SLA1 to SLA4: 15, 45, 7, and 1). A workflow comments on issues without an SLA label or closed after their milestone; one issue, the project proposal (#7), was flagged overdue. |
-| A branch and a pull request per task | 65 pull requests merged, each closing its task issue, so every change links to a task. |
-| Protected main branch | Merges need the backend, frontend, and end-to-end checks to pass. |
-| CI/CD on GitHub Actions | Tests, a production build, and deployment through Render deploy hooks, only from a passing main. Of the last 13 runs on main, 12 passed; the failed one (24 October) had a wrong deploy hook, which was fixed. |
-| Render with Better Stack | Free hosting for the API, the site, and the database; request logs searchable in Better Stack. |
-| Dependabot | Dependency update pull requests; six are open, including two major upgrades (zod 4 and Vitest 4). |
-| AI assistance | Claude Code, for code (mixed by area; about 60% of the application code written by me), documents, and reports, always under my direction and checks; documented in [AI_USAGE.md](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/blob/main/AI_USAGE.md). |
+| One region and one free-text description became structured fields: category, craft type, culture, tools, materials, and 1 to 10 places with an optional origin | Many crafts are made in several places, and free text cannot be filtered; museum records (UNESCO, V&A) use structured fields |
+| Shared lists that users can extend, with descriptions, and admin merging | Seeded lists cannot be complete, and shared items let filters show the same technique across cultures |
+| Description and story split; community stories with their own moderation | Facts and interpretation were mixed in one text; interviewees asked for real cultural context, and one author's text is only one voice |
+| Address lookup moved to the server, rate limited and cached | Follows the OpenStreetMap usage policy and keeps the browser free of third-party calls |
+| Request logging, a health check, and deployment gated by CI | The hosted system must be diagnosable, and a failing build must never go live |
+| Documented API examples, tested against the API | Keeps the API documentation true as the code changes |
 
-## 7. What went well, and what did not
+The architecture itself held: a React single-page application, a Django REST API split into apps whose boundaries are enforced in CI, and PostgreSQL. The design documents v1.0 describe the current system.
 
-**Went well**
+## 5. Test coverage: what is tested, what is not, and why
 
-- Building the backend and frontend feature by feature, with tests in the same pull request, gave a complete first version within two days of Milestone 1 and kept it working while it grew.
-- Using the running system with real sample crafts exposed weaknesses that the SRS draft could not show, such as crafts made in several places and searches that were too broad.
-- Gating deployment on all tests meant no broken build reached the live site.
-- Testing documents against reality found problems: following the installation steps from a fresh clone found three errors, and checking the design documents against the code found stale and wrong statements.
+**Tested.** 725 automated tests: 462 backend tests through the API against PostgreSQL, 252 frontend tests of pages and components with accessibility checks, and 11 end-to-end journeys in a real browser against the production build in Docker, on desktop and phone. Coverage is 96.5% of backend statements and 93.7% of frontend lines. The API examples, data migrations, query counts, permissions, privacy rules, and request logging have their own tests. Three participants ran the core tasks in the user tests. Results and verbose output: [Test Plan and Results v2.0](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/blob/main/docs/Indigenous_Crafts_Test_Plan_and_Results_v2.0.pdf), [docs/test-results/](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/tree/main/docs/test-results/).
 
-**Did not go well**
+**Not tested, and why.**
 
-- Documentation fell behind the code between October and late November and had to be brought up to date at the end, with errors found only then (for example, which users may look up addresses, and who is notified after a review).
-- The user tests were small and unmoderated, and did not measure time, so NFR-01 cannot be confirmed.
-- The deployment still lacks email delivery and persistent file storage, so verification emails are not sent and uploads are lost when the backend redeploys.
-- Two activities ran late or in bursts: the project proposal was flagged overdue, and most commits landed on a few intense days rather than steadily.
+| Not tested | Why |
+|---|---|
+| Real email delivery | No email provider is configured; emails are checked with Django's test outbox instead |
+| The live OpenStreetMap service | Tests must not depend on an outside service or break its usage policy; a stand-in records the requests |
+| The development and production settings files | Tests run with the test settings; production settings are exercised by every deployment |
+| The real Leaflet location picker in component tests | The test browser (jsdom) cannot lay out a map; a stand-in is used, and the map itself is tested with a real Leaflet map and end to end |
+| The error page and parts of the full-screen photo viewer | Rare paths with low risk; they are the main gaps in frontend coverage |
+| Browsers other than Chromium; load at production scale | Out of scope for the course; query counts are tested instead of load |
+| Time to find a first craft (NFR-01) | The user tests were unmoderated and not timed; a timed session is planned |
 
-## 8. Lessons learned
+## 6. Deployment status
 
-- **Documents need tests too.** Each document checked against the system (installation from a fresh clone, design documents against the code, API examples sent to the API) had errors. Where it can be automated, it now is: the API examples and the committed schema are tested on every change.
-- **Keep documentation in the same pull request as the change.** It costs little at the time and avoids a large catch-up at the end.
-- **Look at verbose output, not only the pass count.** Warnings in a passing run pointed to a real markup bug.
-- **Plan user tests before running them.** Decide what to measure (here, time to the first craft) and how to record it.
-- **Small, traceable tasks keep scope changes visible.** New ideas became issues with estimates instead of silent additions.
+| Item | Status |
+|---|---|
+| Site | https://indigenous-crafts-swe.onrender.com |
+| API and documentation | https://indigenous-crafts-api.onrender.com/api/docs/ |
+| Dockerized | Yes: `backend/Dockerfile`, `frontend/Dockerfile`, and `docker-compose.yml` for the whole stack; the end-to-end tests run against it in CI |
+| Hosting | Render: Docker web service, static site, and PostgreSQL; deployed by the CI pipeline only after all tests pass on main |
+| Installation | Wiki page [Installation](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/wiki/Installation), tested from a fresh clone |
 
-## 9. Risks and plan to the final milestone
+**Known issues.** The free host sleeps after 15 minutes without visitors, so the first page takes about a minute. Uploads are lost on redeploy. The free database expires after a set period. There is no email service. The GitHub project board is private; its export is in [docs/project-board.csv](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/blob/main/docs/project-board.csv).
 
-| Risk | Impact | Action |
-|---|---|---|
-| The free database expires after a set period | The live data is lost before the demo | Check the expiry date in Render and upgrade or recreate it before the presentation |
-| The free host sleeps after 15 minutes | The first page of a demo takes about a minute | Open the site a few minutes before presenting |
-| No email service on the deployment | FR-02 stays partial | Configure an email provider and turn off automatic verification, if time allows |
-| Uploads are lost on redeploy | Photos added during the demo can disappear | Avoid redeploying before the demo; persistent storage is future work |
-| Dependency updates are waiting | Security fixes are delayed; major upgrades may break code | Merge the minor updates; leave zod 4 and Vitest 4 until after the release |
+## 7. Reflection: what the build taught me that the plan did not anticipate
 
-Remaining work, by the course deadlines:
+- **The data model in the plan was too coarse.** Only using the running system with real sample crafts showed that crafts are made in several places and that free text cannot be filtered. The model changed several times (structured fields, description and story, dimensions, places, colors, dates), and each change needed a tested data migration.
+- **Documents drift unless they are checked against the system.** Checking the design documents against the code, the installation steps against a fresh clone, and the API examples against the API found errors in all three. The API examples are now tested on every change.
+- **Passing tests can still hide problems.** Warnings in the verbose test output pointed to invalid HTML in the story report dialog.
+- **Free hosting shapes the design.** Sleeping services, a disk that resets, and an expiring database were not in the plan, and they changed how sample data, uploads, and the demo are handled.
+- **My work came in bursts.** Most commits since Milestone 1 landed on a few days (129 on 7 October), with long gaps in between. I plan to work in small, regular steps until the final milestone.
+- **Working with AI needs checks.** AI output can look right while being wrong; my checks caught several such mistakes (listed in AI_USAGE.md).
+
+## 8. Plan for the period to the final milestone
 
 | Task | Due |
 |---|---|
-| Timed session with first-time users on finding a craft, to complete NFR-01 | Before the main deliverables |
-| Pre-release of the software, tagged on main | One day before the demo, and no later than Monday 30 Nov 2026, 18:00 |
-| Main deliverables on Moodle: the report and its links, with the AI usage summary, and the video demo | Monday 30 Nov 2026, 18:00 |
-| Demonstration in class on the deployed system (#18) | On the assigned demo day |
-| Milestone review, updated with the demo feedback | Saturday 5 Dec 2026, 23:59 |
-| Code freeze and final pre-release; close Deployment / Release (#15) after a final check of the live site | Sunday 6 Dec 2026, 23:59 |
-| Final report, digital, on Moodle | Friday 11 Dec 2026, 23:59 |
-| Final report, bound hard copy, signed and identical to the digital one | Before the final exam: Tuesday 15 Dec 2026, 18:45 at the latest |
+| Pre-release 0.2.0-beta (tag milestone-2), report m2_ISIK.md and its links on Moodle, demo video, test credentials | Monday 30 November 2026, 18:00 |
+| Demonstration in class on the deployed system | Tuesday 1 December 2026 |
+| This milestone review, updated with the demo feedback | Saturday 5 December 2026, 23:59 |
+| Code freeze and pre-release | Sunday 6 December 2026, 23:59 |
+| Final report, digital, on Moodle | Friday 11 December 2026, 23:59 |
+| Final report, bound hard copy, signed and identical to the digital one | Tuesday 15 December 2026, by 18:45 |
+
+Work in this period, in small pull requests with a review comment on each before merging: a timed user test for NFR-01; an email provider on the deployment if time allows; the minor dependency updates; and fixes from the demo feedback.
+
+## 9. AI usage summary for this period
+
+I used one AI tool since Milestone 1, Claude Code (Anthropic's Claude, working in the repository from VS Code), for code generation, document generation, and report generation. **Not all of the code was generated with AI:** code is mixed by area, and overall I wrote about 60% of the application code myself, while about 40% was drafted with AI from tasks I specified. Documents and reports were drafted with AI from the code, the tests, and the issue history, then reviewed, corrected, and approved by me. I set each task, its details, and its limits, made the decisions, and checked the output through pull request reviews, the automated tests, and checks against the code and the live site. These checks caught several AI mistakes, listed in [AI_USAGE.md](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/blob/main/AI_USAGE.md), which has the full account.
