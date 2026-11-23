@@ -48,5 +48,6 @@ The source code in this repository. Every feature was built as a task issue unde
 
 | Deliverable | Issue | Document |
 |---|---|---|
+| Milestone review | [#17](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/issues/17) | [[Milestone Review]], also as [Indigenous_Crafts_Milestone_Review_v1.0.pdf](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/blob/main/docs/Indigenous_Crafts_Milestone_Review_v1.0.pdf) |
 | Final project report | [#17](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/issues/17) | [17 - Final Project Report.pdf](https://github.com/user-attachments/files/33912204/17.-.Final.Project.Report.pdf) |
 | Presentation and demonstration | [#18](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/issues/18) | Open |

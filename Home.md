@@ -20,6 +20,7 @@ The free hosting plan sleeps after 15 minutes without visitors, so the first pag
 | If you want to... | Read |
 |---|---|
 | Find a deliverable (SRS, architecture, test plan, report) | [[Deliverables]] |
+| See how the release milestone went, and the plan to closeout | [[Milestone Review]] |
 | See how work is planned, branched, reviewed, and merged | [[Development Workflow]] |
 | Understand the automated tests and deployment | [[CI-CD Pipeline]] |
 | Know how the live site runs, is configured, and logged | [[Deployment and Operations]] |
@@ -34,6 +35,7 @@ The free hosting plan sleeps after 15 minutes without visitors, so the first pag
 - [[Who Am I?]]
 - [[Basic Git Commands]]
 - [[Deliverables]]
+- [[Milestone Review]]
 - [[Development Workflow]]
 - [[CI-CD Pipeline]]
 - [[Deployment and Operations]]
