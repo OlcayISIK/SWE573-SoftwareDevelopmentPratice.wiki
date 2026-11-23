@@ -31,8 +31,8 @@ The source code in this repository. Every feature was built as a task issue unde
 
 | Deliverable | Issue | Document |
 |---|---|---|
-| Test plan | [#13](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/issues/13) | [13 - Test Plan.pdf](https://github.com/user-attachments/files/33911963/13.-.Test.Plan.pdf) |
-| Test cases and test results | [#14](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/issues/14) | [14 - Test Cases and Test Results.pdf](https://github.com/user-attachments/files/33912188/14.-.Test.Cases.and.Test.Results.pdf) |
+| Test plan | [#13](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/issues/13) | [Indigenous_Crafts_Test_Plan_and_Results_v2.0.pdf](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/blob/main/docs/Indigenous_Crafts_Test_Plan_and_Results_v2.0.pdf) (plan and results, with the user tests); first version: [13 - Test Plan.pdf](https://github.com/user-attachments/files/33911963/13.-.Test.Plan.pdf) |
+| Test cases and test results | [#14](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/issues/14) | [Indigenous_Crafts_Test_Plan_and_Results_v2.0.pdf](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/blob/main/docs/Indigenous_Crafts_Test_Plan_and_Results_v2.0.pdf) (plan and results, with the user tests) and verbose output: [docs/test-results/](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/tree/main/docs/test-results); first version: [14 - Test Cases and Test Results.pdf](https://github.com/user-attachments/files/33912188/14.-.Test.Cases.and.Test.Results.pdf) |
 
 ## Release & Docs (due 7 December 2026)
 
