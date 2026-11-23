@@ -105,14 +105,15 @@ The MVP is built, tested, documented, and deployed. Anyone can explore crafts on
 | Uploads are lost on redeploy | Photos added during the demo can disappear | Avoid redeploying before the demo; persistent storage is future work |
 | Dependency updates are waiting | Security fixes are delayed; major upgrades may break code | Merge the minor updates; leave zod 4 and Vitest 4 until after the release |
 
-Remaining work before Project Closeout (12 December 2026):
+Remaining work, by the course deadlines:
 
 | Task | Due |
 |---|---|
-| Individual contributions | 30 Nov |
-| AI_USAGE.md covering all AI use since Milestone 1, with a summary in the report | 30 Nov |
-| Timed session with first-time users on finding a craft, to complete NFR-01 | 1 Dec |
-| Video demo of the core workflow, linked from the report | 5 Dec |
-| Close Deployment / Release (#15) after a final check of the live site | 7 Dec |
-| Final project report updated with this review, the AI summary, and the video link | 10 Dec |
-| Presentation and demonstration on the deployed system (#18) | 12 Dec |
+| Timed session with first-time users on finding a craft, to complete NFR-01 | Before the main deliverables |
+| Pre-release of the software, tagged on main | One day before the demo, and no later than Monday 30 Nov 2026, 18:00 |
+| Main deliverables on Moodle: the report and its links, with the individual contributions, AI_USAGE.md and its summary, and the video demo | Monday 30 Nov 2026, 18:00 |
+| Demonstration in class on the deployed system (#18) | On the assigned demo day |
+| Milestone review, updated with the demo feedback | Saturday 5 Dec 2026, 23:59 |
+| Code freeze and final pre-release; close Deployment / Release (#15) after a final check of the live site | Sunday 6 Dec 2026, 23:59 |
+| Final report, digital, on Moodle | Friday 11 Dec 2026, 23:59 |
+| Final report, bound hard copy, signed and identical to the digital one | Before the final exam: Tuesday 15 Dec 2026, 18:45 at the latest |
