@@ -10,6 +10,7 @@
 - [[Development Workflow]]
 - [[CI-CD Pipeline]]
 - [[Deployment and Operations]]
+- [[Installation]]
 - [[Local Development]]
 
 **About**

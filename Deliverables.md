@@ -42,6 +42,7 @@ The source code in this repository. Every feature was built as a task issue unde
 | User and technical documentation | [#16](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/issues/16) | [16 - User and Technical Documentation.pdf](https://github.com/user-attachments/files/33912196/16.-.User.and.Technical.Documentation.pdf) |
 | Requirement status table | [#15](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/issues/15) | [[Requirement Status]]: every SRS v1.0 requirement as completed, partial, or not started, with links to its documentation, code, tests, and live feature |
 | API documentation (OpenAPI, Swagger UI) | [#16](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/issues/16) | [docs/openapi.yaml](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/blob/main/docs/openapi.yaml): every endpoint, with example requests, responses, and errors for log in, crafts (list, details, publish), profiles, stories, reports, and admin review; interactive at [/api/docs/](https://indigenous-crafts-api.onrender.com/api/docs/) |
+| Installation instructions (Docker and system requirements) | [#16](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/issues/16) | [[Installation]]: system requirements, installation with Docker and without, running the tests, and troubleshooting; tested from a fresh clone |
 
 ## Project Closeout (due 12 December 2026)
 

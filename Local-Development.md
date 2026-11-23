@@ -1,47 +1,16 @@
 # Local Development
 
-## Everything in Docker
+To set up the project, with Docker or without, follow [[Installation]]: it lists the system requirements and every step, and was tested from a fresh clone.
 
-From the repository root:
+## Everyday work
 
-```bash
-docker compose up --build
-```
-
-| Address | What |
+| To | Run |
 |---|---|
-| http://localhost:5173 | The map (production build behind nginx) |
-| http://localhost:8000/api/v1/ | The API |
-| http://localhost:8000/api/docs/ | Interactive API documentation |
-
-Sample crafts load on the first start.
-
-## Backend
-
-Needs Python 3.10 or newer and PostgreSQL 16.
-
-```bash
-cd backend
-python -m venv .venv
-.venv/Scripts/activate        # Windows; use source .venv/bin/activate elsewhere
-pip install -e ".[dev]"
-# set DATABASE_URL in backend/.env
-python manage.py migrate
-python manage.py load_sample_crafts
-python manage.py createsuperuser
-python manage.py runserver
-```
-
-## Frontend
-
-Needs Node.js 24.
-
-```bash
-cd frontend
-npm ci
-npm run dev                   # http://localhost:5173, API calls go to localhost:8000
-npm run generate:api          # refresh the API types from the running backend
-```
+| Start the whole stack in Docker | `docker compose up --build` (from the repository root) |
+| Run the API with automatic reload | `python manage.py runserver` in `backend/`, with the virtual environment active |
+| Run the site with hot reload | `npm run dev` in `frontend/` (http://localhost:5173, API calls go to localhost:8000) |
+| Refresh the frontend's API types | `npm run generate:api` in `frontend/`, with the backend running |
+| Refresh the committed API schema | `python manage.py spectacular --file ../docs/openapi.yaml` in `backend/`, with `DJANGO_SETTINGS_MODULE=config.settings.test` |
 
 ## Before opening a pull request
 

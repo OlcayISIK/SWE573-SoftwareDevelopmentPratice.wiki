@@ -26,7 +26,8 @@ The free hosting plan sleeps after 15 minutes without visitors, so the first pag
 | Get the big picture of the system | [[Architecture]] |
 | Know what is tested and how | [[Testing]] |
 | See each requirement's status, with its code, tests, and live feature | [[Requirement Status]] |
-| Run the project on your machine | [[Local Development]] |
+| Install the project, with Docker or without, and its system requirements | [[Installation]] |
+| Work on the code day to day | [[Local Development]] |
 
 ## Pages
 
@@ -39,4 +40,5 @@ The free hosting plan sleeps after 15 minutes without visitors, so the first pag
 - [[Architecture]]
 - [[Testing]]
 - [[Requirement Status]]
+- [[Installation]]
 - [[Local Development]]
