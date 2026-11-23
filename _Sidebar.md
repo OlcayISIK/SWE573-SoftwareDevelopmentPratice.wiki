@@ -3,6 +3,7 @@
 **Project**
 - [[Deliverables]]
 - [[Milestone Review]]
+- [[Individual Contributions]]
 - [[Architecture]]
 - [[Testing]]
 - [[Requirement Status]]

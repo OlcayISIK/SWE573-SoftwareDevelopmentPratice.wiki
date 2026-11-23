@@ -29,7 +29,7 @@ The MVP is built, tested, documented, and deployed. Anyone can explore crafts on
 | Test plan and results, unit and user tests, verbose output | Done | [Test Plan and Results v2.0](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/blob/main/docs/Indigenous_Crafts_Test_Plan_and_Results_v2.0.pdf); [docs/test-results/](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/tree/main/docs/test-results) |
 | Installation instructions with Docker and system requirements | Done | [[Installation]]; [User and Technical Documentation v2.0](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/blob/main/docs/Indigenous_Crafts_User_and_Technical_Documentation_v2.0.pdf) |
 | Milestone review | Done | This page |
-| Individual contributions | To do | Planned in section 9 |
+| Individual contributions | Done | [[Individual Contributions]] |
 | Short video demo | To do | Planned in section 9 |
 | AI_USAGE.md | To do | Planned in section 9 |
 
@@ -111,7 +111,7 @@ Remaining work, by the course deadlines:
 |---|---|
 | Timed session with first-time users on finding a craft, to complete NFR-01 | Before the main deliverables |
 | Pre-release of the software, tagged on main | One day before the demo, and no later than Monday 30 Nov 2026, 18:00 |
-| Main deliverables on Moodle: the report and its links, with the individual contributions, AI_USAGE.md and its summary, and the video demo | Monday 30 Nov 2026, 18:00 |
+| Main deliverables on Moodle: the report and its links, with AI_USAGE.md and its summary, and the video demo | Monday 30 Nov 2026, 18:00 |
 | Demonstration in class on the deployed system (#18) | On the assigned demo day |
 | Milestone review, updated with the demo feedback | Saturday 5 Dec 2026, 23:59 |
 | Code freeze and final pre-release; close Deployment / Release (#15) after a final check of the live site | Sunday 6 Dec 2026, 23:59 |
