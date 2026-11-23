@@ -31,7 +31,7 @@ The MVP is built, tested, documented, and deployed. Anyone can explore crafts on
 | Milestone review | Done | This page |
 | Individual contributions | Done | [[Individual Contributions]] |
 | Short video demo | To do | Planned in section 9 |
-| AI_USAGE.md | To do | Planned in section 9 |
+| AI_USAGE.md | Done | [AI_USAGE.md](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/blob/main/AI_USAGE.md); its summary goes into the final report |
 
 ## 3. What was built, and when
 
@@ -69,7 +69,7 @@ The MVP is built, tested, documented, and deployed. Anyone can explore crafts on
 | CI/CD on GitHub Actions | Tests, a production build, and deployment through Render deploy hooks, only from a passing main. Of the last 13 runs on main, 12 passed; the failed one (24 October) had a wrong deploy hook, which was fixed. |
 | Render with Better Stack | Free hosting for the API, the site, and the database; request logs searchable in Better Stack. |
 | Dependabot | Dependency update pull requests; six are open, including two major upgrades (zod 4 and Vitest 4). |
-| AI assistance | Used throughout; documented in AI_USAGE.md (planned in section 9). |
+| AI assistance | Claude Code, for code (mixed by area; about 60% of the application code written by me), documents, and reports, always under my direction and checks; documented in [AI_USAGE.md](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/blob/main/AI_USAGE.md). |
 
 ## 7. What went well, and what did not
 
@@ -111,7 +111,7 @@ Remaining work, by the course deadlines:
 |---|---|
 | Timed session with first-time users on finding a craft, to complete NFR-01 | Before the main deliverables |
 | Pre-release of the software, tagged on main | One day before the demo, and no later than Monday 30 Nov 2026, 18:00 |
-| Main deliverables on Moodle: the report and its links, with AI_USAGE.md and its summary, and the video demo | Monday 30 Nov 2026, 18:00 |
+| Main deliverables on Moodle: the report and its links, with the AI usage summary, and the video demo | Monday 30 Nov 2026, 18:00 |
 | Demonstration in class on the deployed system (#18) | On the assigned demo day |
 | Milestone review, updated with the demo feedback | Saturday 5 Dec 2026, 23:59 |
 | Code freeze and final pre-release; close Deployment / Release (#15) after a final check of the live site | Sunday 6 Dec 2026, 23:59 |

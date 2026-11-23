@@ -50,5 +50,6 @@ The source code in this repository. Every feature was built as a task issue unde
 |---|---|---|
 | Milestone review | [#17](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/issues/17) | [[Milestone Review]], also as [Indigenous_Crafts_Milestone_Review_v1.0.pdf](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/blob/main/docs/Indigenous_Crafts_Milestone_Review_v1.0.pdf) |
 | Individual contributions | [#17](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/issues/17) | [[Individual Contributions]], also as [Indigenous_Crafts_Individual_Contributions_v1.0.pdf](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/blob/main/docs/Indigenous_Crafts_Individual_Contributions_v1.0.pdf) |
+| AI usage | [#17](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/issues/17) | [AI_USAGE.md](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/blob/main/AI_USAGE.md): the tool, its use by area, reliance, checks, and limitations, with a summary for the report |
 | Final project report | [#17](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/issues/17) | [17 - Final Project Report.pdf](https://github.com/user-attachments/files/33912204/17.-.Final.Project.Report.pdf) |
 | Presentation and demonstration | [#18](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/issues/18) | Open |
