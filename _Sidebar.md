@@ -2,6 +2,7 @@
 
 **Project**
 - [[Deliverables]]
+- [[Requirements Elicitation]]
 - [[Milestone Review]]
 - [[Individual Contributions]]
 - [[Architecture]]

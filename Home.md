@@ -20,6 +20,7 @@ The free hosting plan sleeps after 15 minutes without visitors, so the first pag
 | If you want to... | Read |
 |---|---|
 | Find a deliverable (SRS, architecture, test plan, report) | [[Deliverables]] |
+| Read the elicitation plans and findings | [[Requirements Elicitation]] |
 | See how the release milestone went, and the plan to closeout | [[Milestone Review]] |
 | See who did what, with the evidence | [[Individual Contributions]] |
 | See how work is planned, branched, reviewed, and merged | [[Development Workflow]] |
@@ -36,6 +37,7 @@ The free hosting plan sleeps after 15 minutes without visitors, so the first pag
 - [[Who Am I?]]
 - [[Basic Git Commands]]
 - [[Deliverables]]
+- [[Requirements Elicitation]]
 - [[Milestone Review]]
 - [[Individual Contributions]]
 - [[Development Workflow]]
