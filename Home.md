@@ -25,6 +25,7 @@ The free hosting plan sleeps after 15 minutes without visitors, so the first pag
 | Know how the live site runs, is configured, and logged | [[Deployment and Operations]] |
 | Get the big picture of the system | [[Architecture]] |
 | Know what is tested and how | [[Testing]] |
+| See each requirement's status, with its code, tests, and live feature | [[Requirement Status]] |
 | Run the project on your machine | [[Local Development]] |
 
 ## Pages
@@ -37,4 +38,5 @@ The free hosting plan sleeps after 15 minutes without visitors, so the first pag
 - [[Deployment and Operations]]
 - [[Architecture]]
 - [[Testing]]
+- [[Requirement Status]]
 - [[Local Development]]

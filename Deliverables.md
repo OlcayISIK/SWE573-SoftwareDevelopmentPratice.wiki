@@ -40,6 +40,7 @@ The source code in this repository. Every feature was built as a task issue unde
 |---|---|---|
 | Deployment and release | [#15](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/issues/15) | Live at https://indigenous-crafts-swe.onrender.com; see [[Deployment and Operations]] |
 | User and technical documentation | [#16](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/issues/16) | [16 - User and Technical Documentation.pdf](https://github.com/user-attachments/files/33912196/16.-.User.and.Technical.Documentation.pdf) |
+| Requirement status table | [#15](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/issues/15) | [[Requirement Status]]: every SRS v1.0 requirement as completed, partial, or not started, with links to its documentation, code, tests, and live feature |
 
 ## Project Closeout (due 12 December 2026)
 
