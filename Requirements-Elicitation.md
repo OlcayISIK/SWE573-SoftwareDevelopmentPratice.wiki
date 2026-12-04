@@ -12,7 +12,7 @@ As stated in the README at Milestone 1:
 
 **Target users:** students, educators, cultural researchers, museum/heritage organizations, and casual learners interested in world cultures.
 
-The living or endangered status was later recorded as Won't in this release (SRS v1.0, FR-30).
+The living or endangered status was first recorded as Won't (SRS v1.0, FR-30) and was then built after the MVP as the practice status of each craft, with a source that users can report (SRS v2.0, FR-30).
 
 ## Stakeholder interviews (issue [#4](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/issues/4))
 

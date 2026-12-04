@@ -40,7 +40,7 @@ Every requirement, with links to its documentation, code, tests, and deployed fe
 | FR-02 email part | Partial | Implemented and tested; the deployment has no email provider yet |
 | NFR-01 30-second target | Partial | The user tests showed the task is completed without help, but did not time it |
 
-No requirement was removed. The full changelog is in [SRS v1.0](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/blob/main/docs/Indigenous_Crafts_SRS_v1.0.pdf), section 1.
+No requirement was removed. The full changelog is in [SRS v1.0](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/blob/milestone-2/docs/Indigenous_Crafts_SRS_v1.0.pdf), section 1.
 
 ## 4. Design changes and the reasoning behind them
 
@@ -57,7 +57,7 @@ The architecture itself held: a React single-page application, a Django REST API
 
 ## 5. Test coverage: what is tested, what is not, and why
 
-**Tested.** 725 automated tests: 462 backend tests through the API against PostgreSQL, 252 frontend tests of pages and components with accessibility checks, and 11 end-to-end journeys in a real browser against the production build in Docker, on desktop and phone. Coverage is 96.5% of backend statements and 93.7% of frontend lines. The API examples, data migrations, query counts, permissions, privacy rules, and request logging have their own tests. Three participants ran the core tasks in the user tests. Results and verbose output: [Test Plan and Results v2.0](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/blob/main/docs/Indigenous_Crafts_Test_Plan_and_Results_v2.0.pdf), [docs/test-results/](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/tree/main/docs/test-results/).
+**Tested.** 725 automated tests: 462 backend tests through the API against PostgreSQL, 252 frontend tests of pages and components with accessibility checks, and 11 end-to-end journeys in a real browser against the production build in Docker, on desktop and phone. Coverage is 96.5% of backend statements and 93.7% of frontend lines. The API examples, data migrations, query counts, permissions, privacy rules, and request logging have their own tests. Three participants ran the core tasks in the user tests. Results and verbose output: [Test Plan and Results v2.0](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/blob/milestone-2/docs/Indigenous_Crafts_Test_Plan_and_Results_v2.0.pdf), [docs/test-results/](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/tree/milestone-2/docs/test-results/).
 
 **Not tested, and why.**
 
