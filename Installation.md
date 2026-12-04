@@ -2,7 +2,7 @@
 
 Indigenous Crafts can be installed in two ways:
 
-- **With Docker (recommended):** one command starts the database, the API, and the site, with 35 sample crafts.
+- **With Docker (recommended):** one command starts the database, the API, and the site, with 48 sample crafts.
 - **Without Docker:** the backend and frontend run directly on your machine, for development.
 
 Both ways were tested from a fresh clone on 23 November 2026, on Windows 11 with Docker Desktop, and the Docker way also runs on Ubuntu in every CI run. The times and sizes below were measured in those tests.
@@ -57,7 +57,7 @@ Both ways were tested from a fresh clone on 23 November 2026, on Windows 11 with
 
    It asks for an email and a password. The account gets the admin role and a verified email, so you can log in at http://localhost:5173/login right away and see the admin menu.
 
-**What starts:** PostgreSQL 16; the backend, which waits for the database, runs the migrations, creates the cache table, loads the 35 sample crafts with their photos (only the first time), and starts Gunicorn; and the frontend production build behind nginx. In this local setup new accounts are verified without email, and uploaded photos are kept in a Docker volume.
+**What starts:** PostgreSQL 16; the backend, which waits for the database, runs the migrations, creates the cache table, loads the 48 sample crafts with their photos (only the first time), and starts Gunicorn; and the frontend production build behind nginx. In this local setup new accounts are verified without email, and uploaded photos are kept in a Docker volume.
 
 ### Everyday commands
 
@@ -103,7 +103,7 @@ Then prepare the database and start the API:
 ```bash
 python manage.py migrate
 python manage.py createcachetable
-python manage.py load_sample_crafts     # optional: the 35 sample crafts
+python manage.py load_sample_crafts     # optional: the 48 sample crafts
 python manage.py createsuperuser
 python manage.py runserver
 ```
@@ -129,9 +129,9 @@ The site is at http://localhost:5173. The development server forwards `/api` and
 
 | Suite | Command | Needs |
 |---|---|---|
-| Backend (462 tests) | `pytest` in `backend/` | The database user can create databases |
-| Frontend (252 tests) | `npm test` in `frontend/` | Nothing else |
-| End-to-end (11 tests) | `npx playwright install chromium` once, then `npm run test:e2e` in `frontend/` | The Docker stack running: `docker compose up -d --build` |
+| Backend (562 tests) | `pytest` in `backend/` | The database user can create databases |
+| Frontend (296 tests) | `npm test` in `frontend/` | Nothing else |
+| End-to-end (12 tests) | `npx playwright install chromium` once, then `npm run test:e2e` in `frontend/` | The Docker stack running: `docker compose up -d --build` |
 
 Verbose output with coverage: `coverage run -m pytest` then `coverage report` in `backend/`, and `npm run test:coverage` in `frontend/`. See [[Testing]].
 

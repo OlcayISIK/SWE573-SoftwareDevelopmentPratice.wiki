@@ -22,6 +22,8 @@ flowchart LR
 
 A newer push to the same branch cancels the run in progress, so only the latest code is tested.
 
+The jobs run their steps in bash with `pipefail`, so a failing test fails its check even though its output is also saved to a report with `tee`.
+
 ## Jobs
 
 ### Backend tests

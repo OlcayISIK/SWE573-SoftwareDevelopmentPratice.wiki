@@ -34,10 +34,10 @@ Each Django app has one job. An import-linter contract keeps the layers in order
 | Layer (top to bottom) | App | Responsibility |
 |---|---|---|
 | 1 | `notifications` | In-app notifications, created from signals |
-| 2 | `social`, `moderation` | Favorites and follows; reports and admin review of crafts, list items, and stories |
-| 3 | `crafts` | Crafts, places, media, lists, stories, browsing, address lookup |
+| 2 | `social`, `moderation` | Favorites and follows; reports and admin review of crafts, list items, stories, and practice statuses |
+| 3 | `crafts` | Crafts, places, parts, media, lists and their Wikidata names, stories, practice status, browsing, address lookup |
 | 4 | `accounts` | Registration, login, profiles, privacy |
-| 5 | `core` | Shared models, permissions, errors, request logging, health check |
+| 5 | `core` | Shared models, permissions, errors, request logging, health check, files kept in the database |
 
 Inside an app, **views** validate input and call **services** for writes and **selectors** for reads. Business rules live in services, so they are tested through the API.
 

@@ -38,7 +38,8 @@ On every start the container runs the migrations, creates the cache table, colle
 | `DATABASE_URL` | The PostgreSQL connection |
 | `DJANGO_ALLOWED_HOSTS`, `CSRF_TRUSTED_ORIGINS` | The backend's own address |
 | `CORS_ALLOWED_ORIGINS`, `FRONTEND_URL` | The static site's address |
-| `SERVE_MEDIA`, `LOAD_SAMPLE_DATA` | Serve uploaded files; load the sample crafts |
+| `LOAD_SAMPLE_DATA` | Load the sample crafts |
+| `MEDIA_STORAGE` | Where uploads are kept; `database` by default in production, so they survive redeploys |
 | `AUTO_VERIFY_EMAIL`, `EMAIL_BACKEND` | Accounts are verified without email until a mail service is set up |
 | `GUNICORN_WORKERS` | 2 on the free plan |
 | `REQUEST_LOG_BODY_LIMIT`, `LOG_FORMAT` | Optional: body length in request logs (2000) and log format (JSON) |
@@ -72,8 +73,8 @@ Passwords, tokens, and other secrets are masked as `***`, uploads are logged by 
 
 | Limit | Effect | Mitigation |
 |---|---|---|
-| The web service sleeps after 15 minutes without traffic | The first request afterwards takes about a minute | Open the site a minute before a demo |
-| No persistent disk | Uploaded files are lost on redeploy | Sample photos are restored automatically on start |
+| The web service sleeps after 15 minutes without traffic | The first request afterwards takes about a minute | The site shows a "Waking up the server" notice and loads the page by itself; open it a minute before a demo |
+| No persistent disk | Files saved to disk are lost on redeploy | Uploads are kept in the database (`MEDIA_STORAGE=database`) and served at `/media/` |
 | The free database expires after 30 days | Data is lost | Upgrade or recreate it before it expires |
 | Better Stack keeps logs for 3 days | Older logs are gone | Investigate problems soon after they happen |
 
