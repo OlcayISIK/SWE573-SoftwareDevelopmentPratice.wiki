@@ -4,6 +4,7 @@
 - [[Deliverables]]
 - [[Requirements Elicitation]]
 - [[Milestone Review]]
+- [[Final Review]]
 - [[Individual Contributions]]
 - [[Architecture]]
 - [[Testing]]

@@ -4,7 +4,7 @@ In the format of the Milestone 2 specification, brought up to date for the pre-r
 
 ### Olcay Işık
 
-**Member:** Olcay Işık ([OlcayISIK](https://github.com/OlcayISIK)). This is an individual project; all 92 issues are assigned to me, and all 94 merged pull requests are mine.
+**Member:** Olcay Işık ([OlcayISIK](https://github.com/OlcayISIK)). This is an individual project; all 92 issues are assigned to me, and all 95 merged pull requests are mine.
 
 **Responsibilities:** everything: requirements elicitation and specification, design, backend, frontend, testing, deployment, documentation, and project management.
 
@@ -108,23 +108,23 @@ Context: the Crafts list page and the map's list view call it from the filter ba
 | [#10 System architecture](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/issues/10) | Backend and frontend architecture, updated to the code at release |
 | [#13](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/issues/13), [#14](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/issues/14) Testing | The test plan, the results with verbose output, and the user tests |
 | [#16 Documentation](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/issues/16) | User and technical documentation, installation instructions tested from a fresh clone |
-| [#17 Report](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/issues/17) | The final report, the milestone review, and AI_USAGE.md |
+| [#17 Report](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/issues/17) | The final report, the milestone review, the final review, and AI_USAGE.md |
 | [#169 Final release](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/issues/169) | Every document brought up to date for the pre-release v0.9, its release notes, and THIRD_PARTY_LICENSES.md |
 
-**Pull requests:** I created and merged all 94 pull requests; each feature pull request closes its task issue, and the release documents reference their deliverable issue. As the only member I had no other reviewer, and GitHub does not let an author approve their own pull request; every pull request was reviewed by me before merging and had to pass the backend, frontend, and end-to-end checks that protect the main branch, which also requires a branch to be up to date with main before it merges. There were no merge conflicts to resolve: the history has no conflict-resolution commits. Dependabot opened 11 dependency pull requests; none were merged.
+**Pull requests:** I created and merged all 95 pull requests; each feature pull request closes its task issue, and the release documents reference their deliverable issue. As the only member I had no other reviewer, and GitHub does not let an author approve their own pull request; every pull request was reviewed by me before merging and had to pass the backend, frontend, and end-to-end checks that protect the main branch, which also requires a branch to be up to date with main before it merges. There were no merge conflicts to resolve: the history has no conflict-resolution commits. Dependabot opened 11 dependency pull requests; none were merged.
 
-**Additional information:** I ran the user tests (three participants on the live site), wrote the wiki (16 pages), and set up the issue template with SLA labels and the workflows that check them. The full figures are on the wiki page [Individual Contributions](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/wiki/Individual-Contributions).
+**Additional information:** I ran the user tests (three participants on the live site), wrote the wiki (17 pages), and set up the issue template with SLA labels and the workflows that check them. The full figures are on the wiki page [Individual Contributions](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/wiki/Individual-Contributions).
 
 ## Contributions in numbers
 
 | Measure | Count |
 |---|---|
 | Issues created and assigned | 92, of which 90 closed |
-| Pull requests created and merged | 94 |
-| Commits | 242, plus 98 merge commits |
+| Pull requests created and merged | 95 |
+| Commits | 243, plus 99 merge commits |
 | Lines added | 26,028 in the backend, 22,190 in the frontend, 322 in the CI and issue workflows (without lock files, generated API types, and binary files) |
 | Code now in the repository | 15,146 lines of Python in 120 backend files (without migrations); 18,869 lines of TypeScript and CSS in 170 frontend files; 651 lines of end-to-end tests; 37 migrations |
 | Automated tests written | 870: 562 backend, 296 frontend, 12 end-to-end |
 | User tests organised | 1 round, 3 participants, 4 tasks |
-| Wiki | 16 pages |
-| Project documents | Proposal, SRS (draft, v1.0, and v2.0), use cases and user stories, backend and frontend architecture, test plan and results, user and technical documentation, milestone review, final report, AI usage, third-party licenses |
+| Wiki | 17 pages |
+| Project documents | Proposal, SRS (draft, v1.0, and v2.0), use cases and user stories, backend and frontend architecture, test plan and results, user and technical documentation, milestone review, final review, final report, AI usage, third-party licenses |
