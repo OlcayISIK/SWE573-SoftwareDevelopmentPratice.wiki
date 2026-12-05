@@ -4,7 +4,7 @@ In the format of the Milestone 2 specification, brought up to date for the pre-r
 
 ### Olcay Işık
 
-**Member:** Olcay Işık ([OlcayISIK](https://github.com/OlcayISIK)). This is an individual project; all 92 issues are assigned to me, and all 95 merged pull requests are mine.
+**Member:** Olcay Işık ([OlcayISIK](https://github.com/OlcayISIK)). This is an individual project; all 92 issues are assigned to me, and all 96 merged pull requests are mine.
 
 **Responsibilities:** everything: requirements elicitation and specification, design, backend, frontend, testing, deployment, documentation, and project management.
 
@@ -111,7 +111,7 @@ Context: the Crafts list page and the map's list view call it from the filter ba
 | [#17 Report](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/issues/17) | The final report, the milestone review, the final review, and AI_USAGE.md |
 | [#169 Final release](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/issues/169) | Every document brought up to date for the pre-release v0.9, its release notes, and THIRD_PARTY_LICENSES.md |
 
-**Pull requests:** I created and merged all 95 pull requests; each feature pull request closes its task issue, and the release documents reference their deliverable issue. As the only member I had no other reviewer, and GitHub does not let an author approve their own pull request; every pull request was reviewed by me before merging and had to pass the backend, frontend, and end-to-end checks that protect the main branch, which also requires a branch to be up to date with main before it merges. There were no merge conflicts to resolve: the history has no conflict-resolution commits. Dependabot opened 11 dependency pull requests; none were merged.
+**Pull requests:** I created and merged all 96 pull requests; each feature pull request closes its task issue, and the release documents reference their deliverable issue. As the only member I had no other reviewer, and GitHub does not let an author approve their own pull request; every pull request was reviewed by me before merging and had to pass the backend, frontend, and end-to-end checks that protect the main branch, which also requires a branch to be up to date with main before it merges. There were no merge conflicts to resolve: the history has no conflict-resolution commits. Dependabot opened 11 dependency pull requests; none were merged.
 
 **Additional information:** I ran the user tests (three participants on the live site), wrote the wiki (17 pages), and set up the issue template with SLA labels and the workflows that check them. The full figures are on the wiki page [Individual Contributions](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/wiki/Individual-Contributions).
 
@@ -120,8 +120,8 @@ Context: the Crafts list page and the map's list view call it from the filter ba
 | Measure | Count |
 |---|---|
 | Issues created and assigned | 92, of which 90 closed |
-| Pull requests created and merged | 95 |
-| Commits | 243, plus 99 merge commits |
+| Pull requests created and merged | 96 |
+| Commits | 244, plus 100 merge commits |
 | Lines added | 26,028 in the backend, 22,190 in the frontend, 322 in the CI and issue workflows (without lock files, generated API types, and binary files) |
 | Code now in the repository | 15,146 lines of Python in 120 backend files (without migrations); 18,869 lines of TypeScript and CSS in 170 frontend files; 651 lines of end-to-end tests; 37 migrations |
 | Automated tests written | 870: 562 backend, 296 frontend, 12 end-to-end |
