@@ -52,7 +52,7 @@ Requirement IDs never change between versions. What changed and why is in the [S
 - [[Requirements Elicitation]]: where the requirements come from
 - [[Design]]: how the system is built to meet them
 - [[Requirement Status]]: the code, tests, and live feature of each requirement
-- [[Testing]]: how the requirements are tested
+- [[Testing]]: the test plan, the test cases, and their results
 
 ## 2. Definitions
 
@@ -1021,7 +1021,7 @@ The findings come from the interviews ([#4](https://github.com/OlcayISIK/SWE573-
 
 ### 11.3 From the functional requirements to the test cases
 
-The use cases say what must happen; these test cases prove it. The steps and expected results are in the [Test Plan and Results](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/blob/main/docs/Indigenous_Crafts_Test_Plan_and_Results_v3.0.pdf), section 4. All of them passed for v0.9.
+The use cases say what must happen, and these test cases check it. Their steps, expected results, and outcomes are in [Testing: Test cases](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/wiki/Testing#4-test-cases). All of them passed for v0.9.
 
 | Requirement | Test cases |
 |---|---|

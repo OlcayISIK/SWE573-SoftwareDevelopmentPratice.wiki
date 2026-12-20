@@ -13,7 +13,7 @@ Code and test links point to commit [`adaffe6`](https://github.com/OlcayISIK/SWE
 | Functional | 28 | 3 | 31 |
 | Non-functional | 11 | 1 | 12 |
 
-All tests run on every pull request (562 backend, 296 frontend, 12 end-to-end), the [verbose output](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/blob/main/docs/test-results) of the tested run is in the repository, and only a passing `main` is deployed; see [[CI-CD Pipeline]], [[Testing]], and the [Test Plan and Results](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/blob/main/docs/Indigenous_Crafts_Test_Plan_and_Results_v3.0.pdf).
+All tests run on every pull request (562 backend, 296 frontend, 12 end-to-end), the [verbose output](https://github.com/OlcayISIK/SWE573-SoftwareDevelopmentPratice/blob/main/docs/test-results) of the tested run is in the repository, and only a passing `main` is deployed; see [[CI-CD Pipeline]] and [[Testing]].
 
 ## Functional requirements
 

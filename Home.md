@@ -21,7 +21,7 @@ The free hosting plan sleeps after 15 minutes without visitors, so the first pag
 |---|---|
 | **Read the requirements: every final FR and NFR, with use case, class, sequence, and state diagrams** | **[[SRS]]** |
 | **Read the design: architecture, data model, class and sequence diagrams, decisions** | **[[Design]]**, [[Backend Design]], [[Frontend Design]] |
-| Find a deliverable (test plan, report, and the submitted PDFs) | [[Deliverables]] |
+| Find a deliverable (report and the submitted PDFs) | [[Deliverables]] |
 | Read the elicitation plans and findings | [[Requirements Elicitation]] |
 | See how the release milestone went, and the plan to closeout | [[Milestone Review]] |
 | See who did what, with the evidence | [[Individual Contributions]] |
@@ -29,7 +29,7 @@ The free hosting plan sleeps after 15 minutes without visitors, so the first pag
 | Understand the automated tests and deployment | [[CI-CD Pipeline]] |
 | Know how the live site runs, is configured, and logged | [[Deployment and Operations]] |
 | Get the big picture of the system | [[Architecture]] |
-| Know what is tested and how | [[Testing]] |
+| **Read the test plan, the test cases, and the results** | **[[Testing]]** |
 | See each requirement's status, with its code, tests, and live feature | [[Requirement Status]] |
 | Install the project, with Docker or without, and its system requirements | [[Installation]] |
 | Work on the code day to day | [[Local Development]] |
