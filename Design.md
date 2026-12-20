@@ -39,7 +39,7 @@ flowchart LR
     Backend -->|"names in other languages"| WD["Wikidata"]
 ```
 
-The technologies are listed on [[Architecture]].
+The software design of both parts, with their layers and the technologies, is on [[Architecture]].
 
 ## 2. Backend modules
 
