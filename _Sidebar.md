@@ -1,14 +1,20 @@
 **[[Home]]**
 
+**Requirements and design**
+- [[SRS]]
+- [[Requirements Elicitation]]
+- [[Requirement Status]]
+- [[Design]]
+- [[Backend Design]]
+- [[Frontend Design]]
+- [[Architecture]]
+- [[Testing]]
+
 **Project**
 - [[Deliverables]]
-- [[Requirements Elicitation]]
 - [[Milestone Review]]
 - [[Final Review]]
 - [[Individual Contributions]]
-- [[Architecture]]
-- [[Testing]]
-- [[Requirement Status]]
 - [[API Usage Scenarios]]
 
 **Process**
