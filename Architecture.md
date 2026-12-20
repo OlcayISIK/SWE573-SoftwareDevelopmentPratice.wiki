@@ -1,6 +1,6 @@
 # Architecture
 
-A React single-page application talks to a Django REST API, which stores its data in PostgreSQL. The full design is in the architecture documents on the [[Deliverables]] page.
+A React single-page application talks to a Django REST API, which stores its data in PostgreSQL. The full design is on [[Design]], with the details on [[Backend Design]] and [[Frontend Design]].
 
 ```mermaid
 flowchart TB
